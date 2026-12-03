@@ -1,0 +1,5 @@
+[build]
+  publish = "netlify-site"
+
+[build.processing]
+  skip_processing = true
