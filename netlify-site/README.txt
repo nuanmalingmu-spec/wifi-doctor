@@ -1,15 +1,11 @@
 WiFi Doctor — Browser Edition
 
-This folder is the public, static website for Netlify.
-No Python server, database, cookies, account, or tracking is required.
+This is the public static site for Netlify. It runs in the visitor's browser and does not require Python, an account, or a local server.
 
-Deploy on Netlify:
-1. Connect this GitHub repository to Netlify, or drag-and-drop this netlify-site folder at https://app.netlify.com/drop.
-2. If connecting GitHub, Netlify reads netlify.toml and publishes the netlify-site directory.
-3. Share the resulting https://....netlify.app URL with your friend.
+Deploy: connect the GitHub repository to Netlify. The root netlify.toml publishes this netlify-site folder. Share the resulting Netlify URL.
 
-Limitations:
-A browser cannot perform ICMP ping to the router, read Wi-Fi signal strength/SSID, inspect Windows adapters, or query the OS DNS server. This page measures browser-to-Cloudflare reachability/latency and optional download/upload throughput. The browser Network Information API is optional and provides estimates only.
+The connection check makes several small no-cors HTTPS requests to Cloudflare's public trace endpoint and measures browser request duration. This is an HTTP response-time estimate, not ICMP ping and not a router test. The speed-test button opens Cloudflare's official browser speed test in a new tab.
 
-Privacy:
-No diagnostic history is stored or sent to a WiFi Doctor server. When a user presses Speed Test, test data is sent to Cloudflare. The page does not ask for SSID, password, or account details.
+Browser limitations: a normal web page cannot read Wi-Fi signal strength, SSID, router gateway, Windows adapter state, or OS DNS settings. Use the original local Windows app for deeper checks on a Windows computer.
+
+Privacy: WiFi Doctor does not store results or send them to its own server. The check sends small requests to Cloudflare. The official speed test is operated by Cloudflare and has its own privacy practices.

@@ -103,3 +103,5 @@ The `netlify-site/` directory is a separate static edition intended for friends 
 The browser edition measures reachability/latency to Cloudflare and offers an optional user-initiated speed test. It cannot read the visitor's Wi-Fi signal strength, SSID, router gateway, Windows adapter state, or OS DNS configuration; browsers intentionally block those capabilities. The original `app.py` remains the deeper Windows-only local diagnostic.
 
 Deploy by connecting this repository to Netlify, or upload the `netlify-site/` folder using Netlify Drop. The visitor's diagnostic results are processed in their browser and are not stored by WiFi Doctor. Speed-test traffic is sent to Cloudflare only after the visitor presses the speed-test button.
+
+The public browser edition checks HTTPS response timing against Cloudflare's trace endpoint. Its speed-test button opens Cloudflare's official speed test in a new tab rather than embedding a private API endpoint.
